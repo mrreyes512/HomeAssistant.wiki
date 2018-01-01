@@ -1,0 +1,11 @@
+## Inspiration and Support
+
+- [Instagraeme](https://github.com/Instagraeme/Home-Assistant-Configuration/raw/master/HomeAssistant.gif)
+- [Dale3h](https://github.com/dale3h/homeassistant-config)
+- [Teagan42](https://github.com/Teagan42/HomeAssistantConfig)
+- [CBulock](https://github.com/cbulock/home-assistant-configs)
+- [chrom3](https://github.com/chrom3)
+
+Thanks to all the people in the [gitter](https://gitter.im/home-assistant/home-assistant) community for listening and help
+
+And thanks to *all* the devs that create the Home Assistant magic
